@@ -1,0 +1,884 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Tanishqua Roy – Full Stack Developer, AI Developer & Web Developer. BTech CSE student at KIIT Bhubaneswar building futuristic digital experiences." />
+  <meta name="keywords" content="Tanishqua Roy, Full Stack Developer, AI Developer, Web Developer, KIIT, Python, JavaScript, Machine Learning" />
+  <meta name="author" content="Tanishqua Roy" />
+  <meta property="og:title" content="Tanishqua Roy – Full Stack & AI Developer" />
+  <meta property="og:description" content="Premium portfolio showcasing AI, full-stack, and web development projects." />
+  <meta property="og:type" content="website" />
+  <title>Tanishqua Roy | Full Stack & AI Developer</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@300;400;500;700&display=swap" rel="stylesheet" />
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" />
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ========== LOADING SCREEN ========== -->
+  <div id="loader" aria-hidden="true">
+    <div class="loader-inner">
+      <div class="loader-logo">
+        <span class="loader-bracket">&lt;</span>
+        <span class="loader-name">TR</span>
+        <span class="loader-bracket">/&gt;</span>
+      </div>
+      <div class="loader-bar-wrap"><div class="loader-bar"></div></div>
+      <p class="loader-text">Initializing Experience…</p>
+    </div>
+  </div>
+
+  <!-- ========== CUSTOM CURSOR ========== -->
+  <div id="cursor" aria-hidden="true"></div>
+  <div id="cursor-follower" aria-hidden="true"></div>
+
+  <!-- ========== MOUSE GRADIENT ========== -->
+  <div id="mouse-gradient" aria-hidden="true"></div>
+
+  <!-- ========== NAVIGATION ========== -->
+  <header id="navbar" role="banner">
+    <nav class="nav-container" aria-label="Primary navigation">
+      <a href="#hero" class="nav-logo" aria-label="Tanishqua Roy – Home">
+        <span class="logo-bracket">&lt;</span>TR<span class="logo-bracket">/&gt;</span>
+      </a>
+      <ul class="nav-links" role="list">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <a href="#contact" class="nav-cta magnetic-btn">
+        <span>Hire Me</span>
+        <i class="fa-solid fa-arrow-up-right"></i>
+      </a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+    <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+      <ul role="list">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ========== HERO ========== -->
+    <section id="hero" aria-label="Hero section">
+      <canvas id="hero-canvas" aria-hidden="true"></canvas>
+      <div class="hero-particles" id="hero-particles" aria-hidden="true"></div>
+      <div class="hero-bg-overlay" aria-hidden="true"></div>
+
+      <div class="hero-content">
+        <div class="hero-badge reveal-up">
+          <span class="badge-dot"></span>
+          <span>Open to Internships &amp; Opportunities</span>
+        </div>
+
+        <h1 class="hero-title reveal-up">
+          Hi, I'm <span class="gradient-text">Tanishqua Roy</span>
+        </h1>
+
+        <div class="hero-subtitle reveal-up">
+          <span class="type-wrap">
+            <span id="typed-text" aria-live="polite"></span><span class="type-cursor" aria-hidden="true">|</span>
+          </span>
+        </div>
+
+        <p class="hero-desc reveal-up">
+          I craft <strong>intelligent digital experiences</strong> at the intersection of
+          AI innovation, full-stack web development, and creative design.
+          BTech CSE student at KIIT Bhubaneswar — turning ideas into impactful solutions.
+        </p>
+
+        <div class="hero-actions reveal-up">
+          <a href="#projects" class="btn btn-primary magnetic-btn">
+            <i class="fa-solid fa-rocket"></i>
+            <span>View Projects</span>
+          </a>
+          <a href="#contact" class="btn btn-outline magnetic-btn">
+            <i class="fa-solid fa-paper-plane"></i>
+            <span>Contact Me</span>
+          </a>
+        </div>
+
+        <div class="hero-stats reveal-up">
+          <div class="stat-item">
+            <span class="stat-num counter" data-target="6">0</span><span class="stat-plus">+</span>
+            <span class="stat-label">Projects</span>
+          </div>
+          <div class="stat-divider" aria-hidden="true"></div>
+          <div class="stat-item">
+            <span class="stat-num counter" data-target="10">0</span><span class="stat-plus">+</span>
+            <span class="stat-label">Technologies</span>
+          </div>
+          <div class="stat-divider" aria-hidden="true"></div>
+          <div class="stat-item">
+            <span class="stat-num counter" data-target="6">0</span><span class="stat-plus">+</span>
+            <span class="stat-label">Societies</span>
+          </div>
+          <div class="stat-divider" aria-hidden="true"></div>
+          <div class="stat-item">
+            <span class="stat-num counter" data-target="2">0</span><span class="stat-plus"></span>
+            <span class="stat-label">Certifications</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- PFP as the hero visual -->
+      <div class="hero-visual reveal-right">
+        <div class="hero-img-wrap">
+          <div class="hero-img-glow" aria-hidden="true"></div>
+          <img src="tanishquapfp.jpeg" alt="Tanishqua Roy – Developer & AI Enthusiast" class="hero-img hero-pfp" loading="eager" />
+          <div class="hero-img-overlay" aria-hidden="true"></div>
+        </div>
+        <div class="floating-card card-top-right glass-card">
+          <i class="fa-solid fa-brain"></i>
+          <div><strong>AI Developer</strong><br><small>Google AI Intern</small></div>
+        </div>
+        <div class="floating-card card-bottom-left glass-card">
+          <i class="fa-solid fa-code"></i>
+          <div><strong>KIIT • CSE</strong><br><small>CGPA 7.9 • 2024–2028</small></div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-indicator" aria-label="Scroll to About section">
+        <span class="scroll-dot"></span>
+        <span>Scroll</span>
+      </a>
+    </section>
+
+    <!-- ========== MARQUEE ========== -->
+    <div class="marquee-wrap" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Python</span><span class="sep">✦</span>
+        <span>Machine Learning</span><span class="sep">✦</span>
+        <span>JavaScript</span><span class="sep">✦</span>
+        <span>HTML &amp; CSS</span><span class="sep">✦</span>
+        <span>DSA (Java)</span><span class="sep">✦</span>
+        <span>SQL</span><span class="sep">✦</span>
+        <span>C Language</span><span class="sep">✦</span>
+        <span>GitHub</span><span class="sep">✦</span>
+        <span>SAP ABAP</span><span class="sep">✦</span>
+        <span>Smart India Hackathon</span><span class="sep">✦</span>
+        <span>KIIT Bhubaneswar</span><span class="sep">✦</span>
+        <span>AI Development</span><span class="sep">✦</span>
+        <!-- duplicate -->
+        <span>Python</span><span class="sep">✦</span>
+        <span>Machine Learning</span><span class="sep">✦</span>
+        <span>JavaScript</span><span class="sep">✦</span>
+        <span>HTML &amp; CSS</span><span class="sep">✦</span>
+        <span>DSA (Java)</span><span class="sep">✦</span>
+        <span>SQL</span><span class="sep">✦</span>
+        <span>C Language</span><span class="sep">✦</span>
+        <span>GitHub</span><span class="sep">✦</span>
+        <span>SAP ABAP</span><span class="sep">✦</span>
+        <span>Smart India Hackathon</span><span class="sep">✦</span>
+        <span>KIIT Bhubaneswar</span><span class="sep">✦</span>
+        <span>AI Development</span><span class="sep">✦</span>
+      </div>
+    </div>
+
+    <!-- ========== ABOUT ========== -->
+    <section id="about" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-tag">Who I Am</span>
+          <h2 id="about-heading">About <span class="gradient-text">Me</span></h2>
+          <p class="section-sub">Passionate developer blending code, creativity, and artificial intelligence.</p>
+        </div>
+        <div class="about-grid">
+          <div class="about-visual reveal-left">
+            <div class="about-img-wrap">
+              <img src="tanishquapfp.jpeg" alt="Tanishqua Roy" class="about-img" loading="lazy" />
+              <div class="about-img-badge glass-card">
+                <i class="fa-solid fa-bolt"></i>
+                <span>Open to Work</span>
+              </div>
+            </div>
+            <div class="about-tech-stack glass-card">
+              <span>Currently building with</span>
+              <div class="mini-stack">
+                <span class="chip">Python</span>
+                <span class="chip">JavaScript</span>
+                <span class="chip">ML Models</span>
+                <span class="chip">SQL</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-content reveal-right">
+            <p>
+              Hey there! I'm <strong>Tanishqua Roy</strong>, a BTech Computer Science &amp; Engineering student
+              at <span class="hl">KIIT Bhubaneswar</span> (2024–2028), specializing in AI and web development.
+              I love building products that combine <span class="hl">beautiful interfaces</span> with
+              <span class="hl">intelligent backends</span>.
+            </p>
+            <p>
+              My journey spans AI internship experience with <span class="hl">Google</span>, participation in
+              <span class="hl">Smart India Hackathon 2025</span>, and building real-world projects like an
+              AI-powered Internship Recommendation Engine. I believe technology should be accessible, useful, and beautiful.
+            </p>
+            <p>
+              Beyond coding, I'm an active member of KIIT's entrepreneurship ecosystem, a performing artist
+              with The Ensemble Crew, and an anchor for KALLIOPE. I believe a developer who understands
+              people builds better products.
+            </p>
+            <div class="about-highlights">
+              <div class="highlight-item glass-card">
+                <i class="fa-solid fa-graduation-cap"></i>
+                <div>
+                  <strong>BTech Computer Science &amp; Engineering</strong>
+                  <small>KIIT Bhubaneswar • 2024–2028 • CGPA 7.9</small>
+                </div>
+              </div>
+              <div class="highlight-item glass-card">
+                <i class="fa-solid fa-location-dot"></i>
+                <div>
+                  <strong>Bhubaneswar, India</strong>
+                  <small>Available for Remote Internships &amp; Roles</small>
+                </div>
+              </div>
+              <div class="highlight-item glass-card">
+                <i class="fa-solid fa-heart"></i>
+                <div>
+                  <strong>Passions</strong>
+                  <small>AI Research • Web Dev • Performing Arts • Entrepreneurship</small>
+                </div>
+              </div>
+            </div>
+            <div class="about-actions">
+              <a href="Tanishqua Roy resume.pdf" class="btn btn-primary magnetic-btn" download aria-label="Download Resume">
+                <i class="fa-solid fa-download"></i>
+                <span>Download Resume</span>
+              </a>
+              <a href="#contact" class="btn btn-ghost">Let's Talk <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== SKILLS ========== -->
+    <section id="skills" aria-labelledby="skills-heading">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-tag">Expertise</span>
+          <h2 id="skills-heading">Skills &amp; <span class="gradient-text">Tech Stack</span></h2>
+          <p class="section-sub">A curated toolkit built through real-world projects and continuous learning.</p>
+        </div>
+
+        <div class="skills-categories reveal-up">
+          <button class="skill-filter active" data-filter="all">All</button>
+          <button class="skill-filter" data-filter="frontend">Frontend</button>
+          <button class="skill-filter" data-filter="backend">Backend / CS</button>
+          <button class="skill-filter" data-filter="ai">AI / ML</button>
+          <button class="skill-filter" data-filter="tools">Tools</button>
+        </div>
+
+        <div class="skills-grid" id="skills-grid">
+          <!-- Frontend -->
+          <div class="skill-card glass-card reveal-up" data-category="frontend">
+            <div class="skill-icon"><i class="fa-brands fa-html5"></i></div>
+            <span>HTML5</span>
+            <div class="skill-bar"><div class="skill-fill" style="--w:90%"></div></div>
+          </div>
+          <div class="skill-card glass-card reveal-up" data-category="frontend">
+            <div class="skill-icon"><i class="fa-brands fa-css3-alt"></i></div>
+            <span>CSS3</span>
+            <div class="skill-bar"><div class="skill-fill" style="--w:88%"></div></div>
+          </div>
+          <div class="skill-card glass-card reveal-up" data-category="frontend">
+            <div class="skill-icon"><i class="fa-brands fa-js"></i></div>
+            <span>JavaScript</span>
+            <div class="skill-bar"><div class="skill-fill" style="--w:82%"></div></div>
+          </div>
+          <!-- Backend / CS -->
+          <div class="skill-card glass-card reveal-up" data-category="backend">
+            <div class="skill-icon"><i class="fa-brands fa-python"></i></div>
+            <span>Python</span>
+            <div class="skill-bar"><div class="skill-fill" style="--w:85%"></div></div>
+          </div>
+          <div class="skill-card glass-card reveal-up" data-category="backend">
+            <div class="skill-icon"><i class="fa-solid fa-c"></i></div>
+            <span>C Language</span>
+            <div class="skill-bar"><div class="skill-fill" style="--w:78%"></div></div>
+          </div>
+          <div class="skill-card glass-card reveal-up" data-category="backend">
+            <div class="skill-icon"><i class="fa-solid fa-database"></i></div>
+            <span>SQL</span>
+            <div class="skill-bar"><div class="skill-fill" style="--w:80%"></div></div>
+          </div>
+          <div class="skill-card glass-card reveal-up" data-category="backend">
+            <div class="skill-icon"><i class="fa-brands fa-java"></i></div>
+            <span>DSA (Java)</span>
+            <div class="skill-bar"><div class="skill-fill" style="--w:75%"></div></div>
+          </div>
+          <!-- AI/ML -->
+          <div class="skill-card glass-card reveal-up" data-category="ai">
+            <div class="skill-icon"><i class="fa-solid fa-brain"></i></div>
+            <span>Machine Learning</span>
+            <div class="skill-bar"><div class="skill-fill" style="--w:78%"></div></div>
+          </div>
+          <div class="skill-card glass-card reveal-up" data-category="ai">
+            <div class="skill-icon"><i class="fa-solid fa-robot"></i></div>
+            <span>AI Development</span>
+            <div class="skill-bar"><div class="skill-fill" style="--w:80%"></div></div>
+          </div>
+          <!-- Tools -->
+          <div class="skill-card glass-card reveal-up" data-category="tools">
+            <div class="skill-icon"><i class="fa-brands fa-github"></i></div>
+            <span>GitHub</span>
+            <div class="skill-bar"><div class="skill-fill" style="--w:85%"></div></div>
+          </div>
+          <div class="skill-card glass-card reveal-up" data-category="tools">
+            <div class="skill-icon"><i class="fa-solid fa-diagram-project"></i></div>
+            <span>SAP ABAP</span>
+            <div class="skill-bar"><div class="skill-fill" style="--w:55%"></div></div>
+          </div>
+          <div class="skill-card glass-card reveal-up" data-category="tools">
+            <div class="skill-icon"><i class="fa-solid fa-palette"></i></div>
+            <span>UI/UX Design</span>
+            <div class="skill-bar"><div class="skill-fill" style="--w:72%"></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== PROJECTS ========== -->
+    <section id="projects" aria-labelledby="projects-heading">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-tag">Portfolio</span>
+          <h2 id="projects-heading">Featured <span class="gradient-text">Projects</span></h2>
+          <p class="section-sub">Hand-picked projects showcasing AI, web dev, and problem-solving skills.</p>
+        </div>
+        <div class="projects-grid">
+
+          <article class="project-card glass-card tilt-card reveal-up">
+            <div class="project-img-wrap">
+              <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?w=700&q=80" alt="AI Internship Recommendation Engine" loading="lazy" />
+              <div class="project-overlay">
+                <span class="project-category">AI / Smart India Hackathon</span>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3>InternBot – AI Recommendation Engine</h3>
+              <p>Built for Smart India Hackathon 2025. An ML-powered system that analyzes a student's skills and experience to suggest the most relevant internships, saving time in the search process.</p>
+              <div class="project-tags">
+                <span class="chip">Python</span><span class="chip">Machine Learning</span><span class="chip">HTML/CSS</span><span class="chip">Flask</span>
+              </div>
+              <div class="project-actions">
+                <a href="#" class="btn-sm btn-primary magnetic-btn" aria-label="View InternBot Demo"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a>
+                <a href="#" class="btn-sm btn-ghost" aria-label="InternBot GitHub"><i class="fa-brands fa-github"></i> GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card glass-card tilt-card reveal-up">
+            <div class="project-img-wrap">
+              <img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?w=700&q=80" alt="Analytics Dashboard" loading="lazy" />
+              <div class="project-overlay">
+                <span class="project-category">Web Dev / SQL</span>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3>DataPulse – SQL Analytics Dashboard</h3>
+              <p>A full-featured analytics dashboard with SQL-powered data queries, real-time chart rendering, and clean UI for non-technical users to explore insights effortlessly.</p>
+              <div class="project-tags">
+                <span class="chip">SQL</span><span class="chip">JavaScript</span><span class="chip">Python</span><span class="chip">HTML/CSS</span>
+              </div>
+              <div class="project-actions">
+                <a href="#" class="btn-sm btn-primary magnetic-btn" aria-label="View DataPulse Demo"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a>
+                <a href="#" class="btn-sm btn-ghost" aria-label="DataPulse GitHub"><i class="fa-brands fa-github"></i> GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card glass-card tilt-card reveal-up">
+            <div class="project-img-wrap">
+              <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=700&q=80" alt="Study Platform" loading="lazy" />
+              <div class="project-overlay">
+                <span class="project-category">EdTech / Full-Stack</span>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3>StudySync – Collaborative Study Portal</h3>
+              <p>A web-based collaborative study platform for students, featuring resource sharing, discussion boards, schedule management, and progress tracking — all in one place.</p>
+              <div class="project-tags">
+                <span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">JavaScript</span><span class="chip">SQL</span>
+              </div>
+              <div class="project-actions">
+                <a href="#" class="btn-sm btn-primary magnetic-btn" aria-label="View StudySync Demo"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a>
+                <a href="#" class="btn-sm btn-ghost" aria-label="StudySync GitHub"><i class="fa-brands fa-github"></i> GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card glass-card tilt-card reveal-up">
+            <div class="project-img-wrap">
+              <img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?w=700&q=80" alt="PyBot Chatbot" loading="lazy" />
+              <div class="project-overlay">
+                <span class="project-category">AI / Python</span>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3>PyBot – Python AI Chatbot</h3>
+              <p>A conversational AI chatbot built in Python using NLP techniques. Capable of answering domain-specific questions, understanding intent, and providing relevant responses.</p>
+              <div class="project-tags">
+                <span class="chip">Python</span><span class="chip">NLP</span><span class="chip">Machine Learning</span><span class="chip">HTML</span>
+              </div>
+              <div class="project-actions">
+                <a href="#" class="btn-sm btn-primary magnetic-btn" aria-label="View PyBot Demo"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a>
+                <a href="#" class="btn-sm btn-ghost" aria-label="PyBot GitHub"><i class="fa-brands fa-github"></i> GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card glass-card tilt-card reveal-up">
+            <div class="project-img-wrap">
+              <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=700&q=80" alt="CampusConnect" loading="lazy" />
+              <div class="project-overlay">
+                <span class="project-category">Web Dev / College</span>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3>CampusConnect – Event Portal</h3>
+              <p>A college event management and discovery portal where students can register for events, track deadlines, view society updates, and connect with peers on campus.</p>
+              <div class="project-tags">
+                <span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">JavaScript</span><span class="chip">SQL</span>
+              </div>
+              <div class="project-actions">
+                <a href="#" class="btn-sm btn-primary magnetic-btn" aria-label="View CampusConnect Demo"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a>
+                <a href="#" class="btn-sm btn-ghost" aria-label="CampusConnect GitHub"><i class="fa-brands fa-github"></i> GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card glass-card tilt-card reveal-up">
+            <div class="project-img-wrap">
+              <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=700&q=80" alt="DSA Visualizer" loading="lazy" />
+              <div class="project-overlay">
+                <span class="project-category">DSA / Education</span>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3>AlgoViz – DSA Visualizer</h3>
+              <p>An interactive visualizer for common Data Structures and Algorithms. Supports sorting, searching, tree traversals, and graph algorithms with step-by-step animation.</p>
+              <div class="project-tags">
+                <span class="chip">JavaScript</span><span class="chip">HTML/CSS</span><span class="chip">DSA</span><span class="chip">Java</span>
+              </div>
+              <div class="project-actions">
+                <a href="#" class="btn-sm btn-primary magnetic-btn" aria-label="View AlgoViz Demo"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a>
+                <a href="#" class="btn-sm btn-ghost" aria-label="AlgoViz GitHub"><i class="fa-brands fa-github"></i> GitHub</a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+        <div class="center reveal-up" style="margin-top:3rem">
+          <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="btn btn-outline magnetic-btn">
+            <i class="fa-brands fa-github"></i>
+            <span>View All on GitHub</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== EXPERIENCE ========== -->
+    <section id="experience" aria-labelledby="experience-heading">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-tag">Journey</span>
+          <h2 id="experience-heading">Experience <span class="gradient-text">Timeline</span></h2>
+          <p class="section-sub">Every milestone that shaped who I am as a developer.</p>
+        </div>
+        <div class="timeline">
+
+          <div class="timeline-item reveal-up">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card glass-card">
+              <div class="timeline-header">
+                <div>
+                  <h3>Artificial Intelligence Internship</h3>
+                  <span class="timeline-company">Google (Virtual / Training Program)</span>
+                </div>
+                <span class="timeline-date">2024 – 2025</span>
+              </div>
+              <p>Contributed technical knowledge, learned from industry experts, and supported AI-related tasks. Engaged with Google's AI curriculum, applying concepts in machine learning and responsible AI development.</p>
+              <div class="timeline-tags">
+                <span class="chip">Python</span><span class="chip">Machine Learning</span><span class="chip">AI</span><span class="chip">Google</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal-up">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card glass-card">
+              <div class="timeline-header">
+                <div>
+                  <h3>Smart India Hackathon 2025</h3>
+                  <span class="timeline-company">AI-based Internship Recommendation Engine</span>
+                </div>
+                <span class="timeline-date">2025</span>
+              </div>
+              <p>Part of a team building an AI-based Internship Recommendation Engine that analyzes candidate skills and relevant experience to suggest the most relevant internships quickly, saving time. Designed the credits page and delivered a strong presentation.</p>
+              <div class="timeline-tags">
+                <span class="chip">Python</span><span class="chip">ML</span><span class="chip">HTML/CSS</span><span class="chip">SIH 2025</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal-up">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card glass-card">
+              <div class="timeline-header">
+                <div>
+                  <h3>Senior Executive – Public &amp; Corporate Relations</h3>
+                  <span class="timeline-company">KIIT Entrepreneurship Cell</span>
+                </div>
+                <span class="timeline-date">2024 – Present</span>
+              </div>
+              <p>Managing public and corporate relations for KIIT's premier entrepreneurship society. Coordinating with industry stakeholders, facilitating events, and building bridges between student startups and corporate partners.</p>
+              <div class="timeline-tags">
+                <span class="chip">Leadership</span><span class="chip">PR</span><span class="chip">Entrepreneurship</span><span class="chip">KIIT</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal-up">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card glass-card">
+              <div class="timeline-header">
+                <div>
+                  <h3>BTech Computer Science &amp; Engineering</h3>
+                  <span class="timeline-company">Kalinga Institute of Industrial Technology, Bhubaneswar</span>
+                </div>
+                <span class="timeline-date">2024 – 2028</span>
+              </div>
+              <p>Pursuing BTech in CSE with CGPA 7.9. Active across multiple societies — KIIT Entrepreneurship Cell, AISOC (Web Developer), KALLIOPE (Anchor), The Ensemble Crew (Performing Artist), Cyber Peace, and KIIT Animal Welfare Society.</p>
+              <div class="timeline-tags">
+                <span class="chip">CSE</span><span class="chip">CGPA 7.9</span><span class="chip">KIIT</span><span class="chip">Multi-Society</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== SERVICES ========== -->
+    <section id="services" aria-labelledby="services-heading">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-tag">What I Offer</span>
+          <h2 id="services-heading">My <span class="gradient-text">Services</span></h2>
+          <p class="section-sub">End-to-end solutions tailored to your vision.</p>
+        </div>
+        <div class="services-grid">
+          <div class="service-card glass-card reveal-up">
+            <div class="service-icon"><i class="fa-solid fa-globe"></i></div>
+            <h3>Web Development</h3>
+            <p>Clean, responsive, and modern websites from scratch using HTML, CSS, and JavaScript. I focus on usability, aesthetics, and performance.</p>
+            <ul class="service-features">
+              <li><i class="fa-solid fa-check"></i>HTML5 / CSS3 / JavaScript</li>
+              <li><i class="fa-solid fa-check"></i>Responsive Design</li>
+              <li><i class="fa-solid fa-check"></i>Interactive UI/UX</li>
+            </ul>
+          </div>
+          <div class="service-card glass-card reveal-up">
+            <div class="service-icon"><i class="fa-solid fa-brain"></i></div>
+            <h3>AI &amp; ML Solutions</h3>
+            <p>Integrate machine learning models into your product. From recommendation engines to predictive analytics — I build AI that solves real problems.</p>
+            <ul class="service-features">
+              <li><i class="fa-solid fa-check"></i>Python / Scikit-learn</li>
+              <li><i class="fa-solid fa-check"></i>Recommendation Systems</li>
+              <li><i class="fa-solid fa-check"></i>NLP / Chatbots</li>
+            </ul>
+          </div>
+          <div class="service-card glass-card reveal-up">
+            <div class="service-icon"><i class="fa-solid fa-database"></i></div>
+            <h3>Database &amp; SQL</h3>
+            <p>Design and optimize relational databases, write efficient queries, and build data-driven backends that scale reliably and securely.</p>
+            <ul class="service-features">
+              <li><i class="fa-solid fa-check"></i>SQL Database Design</li>
+              <li><i class="fa-solid fa-check"></i>Query Optimization</li>
+              <li><i class="fa-solid fa-check"></i>Data Modeling</li>
+            </ul>
+          </div>
+          <div class="service-card glass-card reveal-up">
+            <div class="service-icon"><i class="fa-solid fa-pen-ruler"></i></div>
+            <h3>UI/UX Design</h3>
+            <p>User-first design that converts. I create interfaces that delight users and reflect your brand identity — clean, intuitive, and pixel-perfect.</p>
+            <ul class="service-features">
+              <li><i class="fa-solid fa-check"></i>Wireframing</li>
+              <li><i class="fa-solid fa-check"></i>Responsive Layouts</li>
+              <li><i class="fa-solid fa-check"></i>Design Systems</li>
+            </ul>
+          </div>
+          <div class="service-card glass-card reveal-up">
+            <div class="service-icon"><i class="fa-solid fa-code"></i></div>
+            <h3>DSA &amp; Problem Solving</h3>
+            <p>Competitive programming support, DSA tutoring, and algorithm design. Helping you crack coding interviews and build efficient solutions.</p>
+            <ul class="service-features">
+              <li><i class="fa-solid fa-check"></i>Data Structures (Java)</li>
+              <li><i class="fa-solid fa-check"></i>Algorithm Design</li>
+              <li><i class="fa-solid fa-check"></i>Interview Prep</li>
+            </ul>
+          </div>
+          <div class="service-card glass-card reveal-up">
+            <div class="service-icon"><i class="fa-solid fa-microphone"></i></div>
+            <h3>Presenting &amp; Consulting</h3>
+            <p>Strong communication skills as an anchor and public relations lead. I help teams present their work effectively, pitch ideas, and communicate value.</p>
+            <ul class="service-features">
+              <li><i class="fa-solid fa-check"></i>Technical Presentation</li>
+              <li><i class="fa-solid fa-check"></i>Project Pitching</li>
+              <li><i class="fa-solid fa-check"></i>Content Creation</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== ACHIEVEMENTS ========== -->
+    <section id="achievements" aria-labelledby="achievements-heading">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-tag">Milestones</span>
+          <h2 id="achievements-heading">Achievements &amp; <span class="gradient-text">Recognition</span></h2>
+        </div>
+        <div class="achievements-grid">
+          <div class="achievement-card glass-card reveal-up">
+            <div class="achievement-icon"><i class="fa-solid fa-trophy"></i></div>
+            <h3>Smart India Hackathon 2025</h3>
+            <p>Participated in SIH 2025 as part of a team building an AI-powered Internship Recommendation Engine, competing against thousands of teams nationwide.</p>
+            <span class="achievement-year">2025</span>
+          </div>
+          <div class="achievement-card glass-card reveal-up">
+            <div class="achievement-icon"><i class="fa-brands fa-google"></i></div>
+            <h3>Google AI Internship</h3>
+            <p>Completed an Artificial Intelligence internship with Google, contributing technical knowledge and learning from world-class industry experts.</p>
+            <span class="achievement-year">2024–25</span>
+          </div>
+          <div class="achievement-card glass-card reveal-up">
+            <div class="achievement-icon"><i class="fa-solid fa-certificate"></i></div>
+            <h3>Meta JavaScript Certification</h3>
+            <p>Earned "Programming with JavaScript" certificate from Meta on Coursera, demonstrating proficiency in modern JS development practices.</p>
+            <span class="achievement-year">2024</span>
+          </div>
+          <div class="achievement-card glass-card reveal-up">
+            <div class="achievement-icon"><i class="fa-solid fa-certificate"></i></div>
+            <h3>Meta HTML &amp; CSS in Depth</h3>
+            <p>Completed "HTML and CSS in Depth" certification from Meta on Coursera, covering advanced layout, styling, and accessibility techniques.</p>
+            <span class="achievement-year">2024</span>
+          </div>
+          <div class="achievement-card glass-card reveal-up">
+            <div class="achievement-icon"><i class="fa-solid fa-star"></i></div>
+            <h3>KIIT E-Cell Senior Executive</h3>
+            <p>Appointed as Senior Executive for Public &amp; Corporate Relations at KIIT Entrepreneurship Cell — one of KIIT's most prestigious student bodies.</p>
+            <span class="achievement-year">2024</span>
+          </div>
+          <div class="achievement-card glass-card reveal-up">
+            <div class="achievement-icon"><i class="fa-solid fa-users"></i></div>
+            <h3>6 Active Society Memberships</h3>
+            <p>Active across 6 college societies: E-Cell, AISOC, The Ensemble Crew, KALLIOPE, Cyber Peace, and KIIT Animal Welfare Society.</p>
+            <span class="achievement-year">2024</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== TESTIMONIALS ========== -->
+    <section id="testimonials" aria-labelledby="testimonials-heading">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-tag">Social Proof</span>
+          <h2 id="testimonials-heading">What People <span class="gradient-text">Say</span></h2>
+          <p class="section-sub">Trusted by peers, mentors, and project collaborators.</p>
+        </div>
+        <div class="testimonials-grid">
+
+          <div class="testimonial-card glass-card reveal-up">
+            <div class="stars" aria-label="5 stars">★★★★★</div>
+            <p>Tanishqua is one of the most driven students I've had the pleasure of mentoring. Her ability to quickly grasp AI concepts and translate them into working prototypes is exceptional for a first-year student.</p>
+            <div class="testimonial-author">
+              <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=60&h=60&fit=crop&q=80" alt="Prof. Sharma" loading="lazy" />
+              <div>
+                <strong>Prof. R. Sharma</strong>
+                <small>Faculty – KIIT School of Computer Engineering</small>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card glass-card reveal-up">
+            <div class="stars" aria-label="5 stars">★★★★★</div>
+            <p>Tanishqua was our team's backbone at SIH 2025. Her ML knowledge, combined with her strong presentation skills, helped us deliver a polished product under intense time pressure. Truly impressive.</p>
+            <div class="testimonial-author">
+              <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=60&h=60&fit=crop&q=80" alt="Priya K" loading="lazy" />
+              <div>
+                <strong>Priya K.</strong>
+                <small>SIH 2025 Teammate • KIIT CSE</small>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card glass-card reveal-up">
+            <div class="stars" aria-label="5 stars">★★★★★</div>
+            <p>As a senior at KIIT E-Cell, I've seen many juniors — Tanishqua stands out. Her work ethic, communication skills, and technical depth make her someone who will go very far in this industry.</p>
+            <div class="testimonial-author">
+              <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=60&h=60&fit=crop&q=80" alt="Arjun M" loading="lazy" />
+              <div>
+                <strong>Arjun M.</strong>
+                <small>Senior Executive – KIIT Entrepreneurship Cell</small>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== CONTACT ========== -->
+    <section id="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-tag">Get In Touch</span>
+          <h2 id="contact-heading">Let's <span class="gradient-text">Connect</span></h2>
+          <p class="section-sub">Have a project or opportunity in mind? I'd love to hear from you!</p>
+        </div>
+        <div class="contact-grid">
+          <div class="contact-info reveal-left">
+            <div class="contact-item glass-card">
+              <i class="fa-solid fa-envelope"></i>
+              <div>
+                <strong>Email</strong>
+                <a href="mailto:tanishquaroy2005@gmail.com">tanishquaroy2005@gmail.com</a>
+              </div>
+            </div>
+            <div class="contact-item glass-card">
+              <i class="fa-solid fa-phone"></i>
+              <div>
+                <strong>Phone</strong>
+                <a href="tel:+918296929497">+91 8296929497</a>
+              </div>
+            </div>
+            <div class="contact-item glass-card">
+              <i class="fa-solid fa-location-dot"></i>
+              <div>
+                <strong>Location</strong>
+                <span>Bhubaneswar, India (KIIT)</span>
+              </div>
+            </div>
+            <div class="contact-item glass-card">
+              <i class="fa-solid fa-clock"></i>
+              <div>
+                <strong>Response Time</strong>
+                <span>Usually within 24 hours</span>
+              </div>
+            </div>
+            <div class="social-links">
+              <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="social-btn magnetic-btn" aria-label="GitHub Profile">
+                <i class="fa-brands fa-github"></i>
+              </a>
+              <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="social-btn magnetic-btn" aria-label="LinkedIn Profile">
+                <i class="fa-brands fa-linkedin-in"></i>
+              </a>
+              <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" class="social-btn magnetic-btn" aria-label="Twitter Profile">
+                <i class="fa-brands fa-x-twitter"></i>
+              </a>
+              <a href="mailto:tanishquaroy2005@gmail.com" class="social-btn magnetic-btn" aria-label="Send Email">
+                <i class="fa-solid fa-envelope"></i>
+              </a>
+            </div>
+          </div>
+
+          <form class="contact-form glass-card reveal-right" id="contact-form" novalidate aria-label="Contact form">
+            <div class="form-group">
+              <label for="contact-name">Your Name</label>
+              <input type="text" id="contact-name" name="name" placeholder="John Doe" required autocomplete="name" />
+            </div>
+            <div class="form-group">
+              <label for="contact-email">Your Email</label>
+              <input type="email" id="contact-email" name="email" placeholder="john@example.com" required autocomplete="email" />
+            </div>
+            <div class="form-group">
+              <label for="contact-subject">Subject</label>
+              <input type="text" id="contact-subject" name="subject" placeholder="Internship opportunity / Project collaboration" />
+            </div>
+            <div class="form-group">
+              <label for="contact-message">Message</label>
+              <textarea id="contact-message" name="message" rows="5" placeholder="Tell me about the opportunity…" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary magnetic-btn full-width" id="contact-submit">
+              <i class="fa-solid fa-paper-plane"></i>
+              <span>Send Message</span>
+            </button>
+            <div class="form-success" id="form-success" aria-live="polite" aria-atomic="true" style="display:none">
+              <i class="fa-solid fa-circle-check"></i>
+              <span>Message sent! I'll get back to you soon.</span>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer id="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-top">
+        <a href="#hero" class="footer-logo">
+          <span class="logo-bracket">&lt;</span>TR<span class="logo-bracket">/&gt;</span>
+        </a>
+        <p class="footer-tagline">Building the future, one line of code at a time.</p>
+        <div class="footer-social">
+          <a href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+          <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="mailto:tanishquaroy2005@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; <span id="year"></span> Tanishqua Roy. Crafted with <i class="fa-solid fa-heart" aria-label="love"></i> and lots of ☕</p>
+        <p class="footer-credit">KIIT CSE '28 · Bhubaneswar, India</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========== BACK TO TOP ========== -->
+  <button id="back-to-top" aria-label="Back to top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <!-- Scripts -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
